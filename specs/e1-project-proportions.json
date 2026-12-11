@@ -1,0 +1,432 @@
+{
+  "schema": "shanhai-project-proportions.v1",
+  "description": "ORDER-2026-12-11-07 项目实测基准。可见部位用锁定原生 4K，后腰遮挡项按主理人授权使用 R25；制作鞋跟增量与真实穿着净增高分列。",
+  "projectId": "proj-e1-white-fox",
+  "characterName": "白色九尾狐 E1",
+  "archetype": "adult_female",
+  "sourceReferences": {
+    "basebodyOrConceptFront": "E:\\UEProjects\\ShanHaiAssets\\Tripo\\characters\\shared_female_body\\references\\v003-semireal-4k-r02\\front.png",
+    "basebodySide": "E:\\UEProjects\\ShanHaiAssets\\Tripo\\characters\\shared_female_body\\references\\v003-semireal-4k-r02\\left.png",
+    "basebodyBack": "E:\\UEProjects\\ShanHaiAssets\\Tripo\\characters\\shared_female_body\\references\\v003-semireal-4k-r02\\back.png"
+  },
+  "scaleMeters": {
+    "bareHeightCm": 170.0,
+    "heelOrSoleOffsetCm": 6.25287,
+    "dressedTotalHeightCm": 176.25287,
+    "note": "按任务单将实测外部跟座高度用作制作标尺增量。每幅着装图使用本视图去耳髻头顶至同靴跟底的像素高 H 与跟座高度 h，按 170*h/(H-h) 换算。左与背双跟三次吻合取中位；右侧靴的独立偏差另记。人体在靴内的生物力学净增高未观测。"
+  },
+  "dynamic2DBaseline": {
+    "measurementMethod": "严格使用真实解剖锚点：头颅顶（不含发髻/发冠/兽耳/头角/头盔）至下颏；更抗发包干扰的纯脸高锚点为「眉眼中心线至下颏尖（browToChinPct）」。",
+    "bareHeadRatio": 8.0162,
+    "dressedHeadRatio": 8.31105,
+    "skullCrownToChinPct": 12.47473,
+    "browToChinPct": 6.41785,
+    "frontVisibleNeckPct": 4.62027,
+    "frontShoulderLinePct": 16.24225,
+    "frontWaistLinePct": 32.68842,
+    "frontHipLinePct": 44.93214,
+    "note": "以裸足 4K 侧图可见颅顶（避开后髻）至足底的 3463px 作标尺；同一注册画布的正视足底回推正视比例尺起点。帽缘被髻遮挡，未把发包最高点当颅顶。眉/瞳各自亮度中心取双眼均值，再取眉眼中线。"
+  },
+  "dynamicSectionAspectRatios": {
+    "headZygomaticWidthOverSkullDepth": 0.65957,
+    "neckWidthOverDepth": 1.19231,
+    "chestWidthOverDepth": 1.18644,
+    "waistWidthOverDepth": {
+      "value": 1.37188,
+      "source": "3d-section-from-locked-v003-r25-unoccluded",
+      "widthCm": 19.92347,
+      "depthCm": 14.52273,
+      "zFromBareSoleCm": 114.42968
+    },
+    "hipWidthOverDepth": 1.76796,
+    "note": "2D 与 3D 必须按完全相同的解剖截面语义取样。"
+  },
+  "relativeTolerances": {
+    "twoDFiveLineSpreadMaxPct": 2.5,
+    "twoDFaceHeightMatchRelativePct": 6.0,
+    "twoDVisibleNeckMatchRelativePct": 12.0,
+    "threeDSectionAspectMaxDiffPct": 5.0,
+    "threeDSilhouetteIoUMin": 0.85,
+    "threeDSymmetryMeanMaxMm": 3.0,
+    "lowPolySurfaceSoftToleranceMm": 2.0
+  },
+  "status": "MEASURED",
+  "allowedForStage04": false,
+  "sourceSHA256": {
+    "v003-semireal-4k-r02/front.png": "beca878d25f9a90e221864a8b5f2d4d8e0674d708104b606ef666a3e06f55ca0",
+    "v003-semireal-4k-r02/left.png": "8e723792c95a5d86749810adfb8e93991b1dd848d85a70638342aaa70fd20cc1",
+    "v003-semireal-4k-r02/right.png": "1392d32ee999956f51e19088cca0092ddeabb0326b0892c95dba84796cff5798",
+    "v003-semireal-4k-r02/back.png": "d2e8c4da0e3078ce4141487ad2997c216cce1a2869602dc7ab898b3012842c7d",
+    "repair-r03/front.png": "7dab59eb0ab0ff1aead601618e151ac95b6748fbe13c526b264a386ffe80c400",
+    "repair-r03/left.png": "7f788089bb2aceec3dc7e1d54c713d9b3670f5effb064be96d010a4ff8e4501c",
+    "repair-r03/right.png": "b03bed21acb2353b06db1f3b2b841af96670d8082fcf64da5c86eea2e1e2ff92",
+    "repair-r03/back.png": "639e8489c5ff4f59562523f54f9a156255e4940b84ece33b3666cc3e6f9943ff"
+  },
+  "measurementEvidence": {
+    "method": "对指定原 PNG 作逐图解剖区域定位，在原分辨率用亮度/轮廓梯度、稳健局部极值、截面宽度和归一高度取数。百分比未套任务单示例数字。",
+    "viewsArePixelMirrors": true,
+    "front": {
+      "crownYPx": 191.0,
+      "crownXPx": 1086.57563,
+      "crownArcFitRMSPx": 2.17822,
+      "crownSamples": [
+        [
+          951,
+          255
+        ],
+        [
+          959,
+          245
+        ],
+        [
+          967,
+          234
+        ],
+        [
+          975,
+          223
+        ],
+        [
+          983,
+          216
+        ],
+        [
+          991,
+          211
+        ],
+        [
+          999,
+          207
+        ],
+        [
+          1172,
+          205
+        ],
+        [
+          1180,
+          209
+        ],
+        [
+          1188,
+          214
+        ],
+        [
+          1196,
+          221
+        ],
+        [
+          1204,
+          230
+        ],
+        [
+          1212,
+          242
+        ],
+        [
+          1220,
+          254
+        ]
+      ],
+      "soleYPx": 3654,
+      "staturePx": 3463.0,
+      "pixelsPerCm": 20.37059,
+      "browCentersYPx": [
+        382,
+        382
+      ],
+      "pupilCentersYPx": [
+        420,
+        419
+      ],
+      "browEyeMidlineYPx": 400.75,
+      "chinYPx": 623,
+      "suprasternalNotchYPx": 783,
+      "shoulderLeftRightXY": [
+        [
+          848,
+          754.0
+        ],
+        [
+          1306,
+          752.9385
+        ]
+      ],
+      "shoulderYPx": 753.46925,
+      "waistYPx": 1323,
+      "hipYPx": 1747,
+      "crownBasis": "以原生侧视外露颅顶到足底的可见长度，按正视图足底对齐；前视遮挡弧线续合只作附带诊断。",
+      "frontOnlyOccludedArcExtrapolationYPx": 169.0281
+    },
+    "side": {
+      "crownYPx": 190,
+      "soleYPx": 3653,
+      "staturePx": 3463,
+      "pixelsPerCm": 20.37059
+    },
+    "back": {
+      "soleYPx": 3651
+    },
+    "sectionMeasurements": {
+      "head": {
+        "frontYPx": 456,
+        "frontXPx": [
+          960,
+          1208
+        ],
+        "sideYPx": 381,
+        "sideXPx": [
+          884,
+          1260
+        ],
+        "widthPx": 248,
+        "depthPx": 376,
+        "widthOverDepth": 0.65957,
+        "definition": "颧弓软组织边缘，不含人耳；侧面取额部至枕部可见贴头发面外轮廓，不含后髻。"
+      },
+      "neck": {
+        "frontYPx": 671,
+        "frontXPx": [
+          991,
+          1177
+        ],
+        "sideYPx": 670,
+        "sideXPx": [
+          1024,
+          1180
+        ],
+        "widthPx": 186,
+        "depthPx": 156,
+        "widthOverDepth": 1.19231,
+        "definition": "下颏至窝的上三成处，避开斜方肌和肩遮挡。"
+      },
+      "chest": {
+        "frontYPx": 1084,
+        "frontXPx": [
+          837,
+          1327
+        ],
+        "sideYPx": 1083,
+        "sideXPx": [
+          793,
+          1206
+        ],
+        "widthPx": 490,
+        "depthPx": 413,
+        "widthOverDepth": 1.18644,
+        "definition": "侧视胸部最前投影，前胸与背壁均可见；正视剔除手臂。"
+      },
+      "hip": {
+        "frontYPx": 1747,
+        "frontXPx": [
+          764,
+          1404
+        ],
+        "sideYPx": 1746,
+        "sideXPx": [
+          938,
+          1300
+        ],
+        "widthPx": 640,
+        "depthPx": 362,
+        "widthOverDepth": 1.76796,
+        "definition": "侧视臀部后突最大层；正面归一到同层，不用大腿最大宽度。"
+      },
+      "waist": {
+        "frontYPx": 1323,
+        "frontXPx": [
+          886,
+          1277
+        ],
+        "widthPx": 391,
+        "sideYPx": 1322,
+        "sideVisibleEnvelopeXPx": [
+          863,
+          1164
+        ],
+        "torsoDepthPx": null,
+        "widthOverDepth": null,
+        "status": "OCCLUDED",
+        "explanation": "侧面后界为肘部/前臂轮廓。侧视两图逐像素镜像，两张图均看不到同高后腰边。包络厚度是上界。",
+        "envelopeDepthUpperBoundPx": 301,
+        "widthOverDepthLowerBound": 1.299,
+        "acceptedReference": {
+          "value": 1.37188,
+          "source": "3d-section-from-locked-v003-r25-unoccluded",
+          "widthCm": 19.92347,
+          "depthCm": 14.52273,
+          "zFromBareSoleCm": 114.42968
+        },
+        "testInStep04": "按足底、身体坐标和鞋跟标定对齐，穿靴后采同一躯干部位，剔除双臂；对比 R25 的同高纯躯干比。"
+      }
+    },
+    "heelSeatMeasurements": [
+      {
+        "view": "left",
+        "centerXPx": 1160,
+        "seatYPx": 3616,
+        "contactYPx": 3744.0,
+        "externalHeightPx": 128.0,
+        "heightCmAtBareReferenceScaleOnly": 6.28357,
+        "unitsNote": "原生像素实测；厘米仅以 v003 前视原图同像素尺度作对比，不代表已证实两图共用相机比例。",
+        "visibleCapYPx": 138.0,
+        "capXWindow": [
+          962,
+          1007
+        ],
+        "statureToHeelContactPx": 3606.0,
+        "productionPixelsPerCm": 20.45882,
+        "externalHeightCmInProductionFrame": 6.25647
+      },
+      {
+        "view": "back",
+        "centerXPx": 941,
+        "seatYPx": 3622,
+        "contactYPx": 3749.0,
+        "externalHeightPx": 127.0,
+        "heightCmAtBareReferenceScaleOnly": 6.23448,
+        "unitsNote": "原生像素实测；厘米仅以 v003 前视原图同像素尺度作对比，不代表已证实两图共用相机比例。",
+        "visibleCapYPx": 141.0,
+        "capXWindow": [
+          1035,
+          1100
+        ],
+        "statureToHeelContactPx": 3608.0,
+        "productionPixelsPerCm": 20.47647,
+        "externalHeightCmInProductionFrame": 6.20224
+      },
+      {
+        "view": "back",
+        "centerXPx": 1236,
+        "seatYPx": 3621,
+        "contactYPx": 3749.0,
+        "externalHeightPx": 128.0,
+        "heightCmAtBareReferenceScaleOnly": 6.28357,
+        "unitsNote": "原生像素实测；厘米仅以 v003 前视原图同像素尺度作对比，不代表已证实两图共用相机比例。",
+        "visibleCapYPx": 141.0,
+        "capXWindow": [
+          1035,
+          1100
+        ],
+        "statureToHeelContactPx": 3608.0,
+        "productionPixelsPerCm": 20.47059,
+        "externalHeightCmInProductionFrame": 6.25287
+      },
+      {
+        "view": "right",
+        "centerXPx": 1016,
+        "seatYPx": 3574,
+        "contactYPx": 3740.0,
+        "externalHeightPx": 166.0,
+        "heightCmAtBareReferenceScaleOnly": 8.149,
+        "unitsNote": "原生像素实测；厘米仅以 v003 前视原图同像素尺度作对比，不代表已证实两图共用相机比例。",
+        "visibleCapYPx": 138.0,
+        "capXWindow": [
+          1128,
+          1162
+        ],
+        "statureToHeelContactPx": 3602.0,
+        "productionPixelsPerCm": 20.21176,
+        "externalHeightCmInProductionFrame": 8.21304
+      }
+    ],
+    "dressedToBareRegistrationCheck": {
+      "anchorNames": [
+        "画面左侧可见肩峰",
+        "裆下净空起点（含裤裆厚度差异）",
+        "画面左腿髌骨亮斑中心"
+      ],
+      "baseYPx": [
+        754.0,
+        1834.0,
+        2499.0
+      ],
+      "dressedYPx": [
+        778.01238,
+        1887.0,
+        2674.0
+      ],
+      "scale": 1.08078,
+      "translateYPx": -52.96752,
+      "residualPx": [
+        16.07369,
+        -42.17834,
+        26.10465
+      ],
+      "rmsPx": 30.10442,
+      "frontContactYPx": 3746,
+      "extrapolatedBareFootYPxInDress": 3896.19332,
+      "impliedLiftPx": -150.19332,
+      "note": "以穿短裤的裆下和髌骨表面亮斑作可见控制点，有服装修饰/光照误差，只作相似配准一致性检验，不能据此写净身高增量。"
+    },
+    "waistR25": {
+      "sourceFile": "E:\\UEProjects\\ShanHaiAssets\\Blender\\v003-basebody-low-neck-lock\\v003-smoothed-sculpt-source.blend",
+      "sha256": "6dad0941561a952b5c9aff298de611915b183c24c0b6cca99ead760208b90a6c",
+      "object": "SK_BaseBody_v003_High_Sculpt_Source",
+      "sectionWorldZM": 1.1442967533095507,
+      "torsoSelectionMethod": "按赤足实测正面腰线距足底的像素占 170 cm 换算同一 Z。在世界坐标平面与全部三角面求精确交线，按共享边连接封闭环。只取跨 X=0 的躯干环，其余两个独立闭环是双臂，未计入宽和厚。",
+      "loops": [
+        {
+          "points": 651,
+          "minWorldXYm": [
+            -0.32488525685785,
+            0.0032277761158871123
+          ],
+          "maxWorldXYm": [
+            -0.23752277345065742,
+            0.0625152631519473
+          ],
+          "widthCm": 8.73624834071926,
+          "depthCm": 5.928748703606019,
+          "areaCm2": 39.25069824959326,
+          "ratio": 1.473539995953218
+        },
+        {
+          "points": 1520,
+          "minWorldXYm": [
+            -0.09963232429358955,
+            -0.09045173704105881
+          ],
+          "maxWorldXYm": [
+            0.09960239186885797,
+            0.05477555834894318
+          ],
+          "widthCm": 19.923471616244754,
+          "depthCm": 14.522729539000201,
+          "areaCm2": 233.9159894937513,
+          "ratio": 1.3718820255339108
+        },
+        {
+          "points": 652,
+          "minWorldXYm": [
+            0.23749692484557094,
+            0.003209270032342535
+          ],
+          "maxWorldXYm": [
+            0.32487783659794106,
+            0.06263360603310664
+          ],
+          "widthCm": 8.738091175237011,
+          "depthCm": 5.94243360007641,
+          "areaCm2": 39.37365993571973,
+          "ratio": 1.470456678746003
+        }
+      ]
+    }
+  },
+  "blockedFields": [],
+  "externalHeelGeometry": {
+    "nearBootMedianPx": 128.0,
+    "nearBootMedianCmAtBareReferenceScaleOnly": 6.28357,
+    "measuredRightSidePx": 166.0,
+    "definition": "近靴中心轴，外部跟座缝至后跟底。背视两只与左侧近靴互证，右视图高度另列。",
+    "productionOffsetCm": 6.25287,
+    "rightViewProductionOffsetCm": 8.21304,
+    "physiologicalHeightGainCm": null
+  },
+  "diagnostics": [
+    "E:\\UEProjects\\ShanHaiAssets\\Tripo\\characters\\nine_tailed_fox\\e1-step03-outfit-props-4k\\repair-r04\\diagnostics\\v003-native-landmarks-and-occluded-waist.png",
+    "E:\\UEProjects\\ShanHaiAssets\\Tripo\\characters\\nine_tailed_fox\\e1-step03-outfit-props-4k\\repair-r04\\diagnostics\\r03-four-heel-seat-observations.png",
+    "E:\\UEProjects\\ShanHaiAssets\\Tripo\\characters\\nine_tailed_fox\\e1-step03-outfit-props-4k\\repair-r04\\diagnostics\\r25-torso-waist-section.png"
+  ],
+  "releaseCondition": "本比例基准已建档。Step 04 的资产放行另取决于 R04 实审通过。"
+}

@@ -1,0 +1,126 @@
+{
+  "project": "山海 · 白狐 E1",
+  "transfer": "git-lfs",
+  "sourceFileCount": 19,
+  "totalSizeBytes": 758551172,
+  "files": [
+    {
+      "path": "head/E1_R04_Head_BaldCraniumProxy_ForMetaHuman.fbx",
+      "sizeBytes": 93282700,
+      "sha256": "f52816e0b25d6d6021fbf946e1dd85feb84ca893e560b1b3509b696a8a2a8da6",
+      "split": false
+    },
+    {
+      "path": "head/E1_R04_Solver_BaseColor.jpg",
+      "sizeBytes": 11508743,
+      "sha256": "7b7f6a3c8f1e9f70f3b5dc7f348e6df9f05b82aceca4493feb170e814315862b",
+      "split": false
+    },
+    {
+      "path": "body/v003_R25_Body_ForMetaHumanConform.fbx",
+      "sizeBytes": 84589580,
+      "sha256": "365ad61d6294cb6edbbce5250253d5e52f3c0b5ae3ceb7487774c89a36112f43",
+      "split": false
+    },
+    {
+      "path": "outfit-and-sleeve/e1_left_sleeve_h35_r01.glb",
+      "sizeBytes": 154612700,
+      "sha256": "b7a2d5e3657bf9cabe1856cf352dcf872229016e19c273d55f94d414df459d19",
+      "split": false
+    },
+    {
+      "path": "outfit-and-sleeve/e1_outfit_h35_r01_clean.glb",
+      "sizeBytes": 153519192,
+      "sha256": "70da53946429fd1348d9007883db10cdf6be1f6798950f67de7d82cc48fb6547",
+      "split": false
+    },
+    {
+      "path": "outfit-and-sleeve/tripo-segments/outfit-segment-catalogue.glb",
+      "sizeBytes": 33622016,
+      "sha256": "170c2e184233be594b85a72dd4ea0a46f6e15633bbcf7027413a04248c71fa22",
+      "split": false,
+      "sourceTaskId": "01a26482-843a-7bb4-88b1-e2e3be2a7788",
+      "meshCount": 74
+    },
+    {
+      "path": "outfit-and-sleeve/tripo-segments/sleeve-segment-catalogue.glb",
+      "sizeBytes": 29937200,
+      "sha256": "2583f879b4aa4ae2e690c6bebe49b773ec11971746a56996a5639c5fd25f08cc",
+      "split": false,
+      "sourceTaskId": "01a26483-518e-78f4-9591-60ae33ee21df",
+      "meshCount": 17
+    },
+    {
+      "path": "ears-and-tail/E1_FoxEars_QuadriFlow_4K.fbx",
+      "sizeBytes": 230796,
+      "sha256": "298b985486a5cc9112d39875edd9dbddc1233d649dfce8f2457a7612e780eb0f",
+      "split": false
+    },
+    {
+      "path": "ears-and-tail/e1_fox_tail_h35_r01.glb",
+      "sizeBytes": 153027080,
+      "sha256": "7ba5355a498cac27b0c7062a8e43752caa879e6cfb6d2b4830a63392e7177fba",
+      "split": false
+    },
+    {
+      "path": "specs/e1-project-proportions.json",
+      "sizeBytes": 14888,
+      "sha256": "2a9a6748e0c5bc835df62661414487e3cb84d4fb83c5a19b4715a0ed42f8d351",
+      "split": false
+    },
+    {
+      "path": "specs/rig-physics-manifest.json",
+      "sizeBytes": 9277,
+      "sha256": "94b1dd1d503c80e6d40cd9571cd242b0b4b4b94a01f88c17b370018209b3168a",
+      "split": false
+    },
+    {
+      "path": "ears-and-tail/E1_FoxEars_4K_Textures/E1_FoxEar_L_AO.png",
+      "sizeBytes": 6013726,
+      "sha256": "9f4aa927f5d8896e2fe02ddc079f9368a31d533243a22ff77c662d92d836d2c0",
+      "split": false
+    },
+    {
+      "path": "ears-and-tail/E1_FoxEars_4K_Textures/E1_FoxEar_L_BaseColor.png",
+      "sizeBytes": 4022871,
+      "sha256": "e52b755d3c8f1e02ef7eb6251b5ecc0715e6eede467c58f282893751371bc217",
+      "split": false
+    },
+    {
+      "path": "ears-and-tail/E1_FoxEars_4K_Textures/E1_FoxEar_L_NormalDX.png",
+      "sizeBytes": 10198050,
+      "sha256": "62a37ce433238cc5780bc9cccabb19415ac32fa2e4c70bce4a7801c46637cea8",
+      "split": false
+    },
+    {
+      "path": "ears-and-tail/E1_FoxEars_4K_Textures/E1_FoxEar_L_Roughness.png",
+      "sizeBytes": 1815254,
+      "sha256": "cc6c4cc5dd1c858acaa8bd3714838e65cf4e72a507cd1a36d9848175c6757d17",
+      "split": false
+    },
+    {
+      "path": "ears-and-tail/E1_FoxEars_4K_Textures/E1_FoxEar_R_AO.png",
+      "sizeBytes": 6036946,
+      "sha256": "b293092d9427154c0cd7ee47366f957b1b3497ee4d8b36ccd459885434038532",
+      "split": false
+    },
+    {
+      "path": "ears-and-tail/E1_FoxEars_4K_Textures/E1_FoxEar_R_BaseColor.png",
+      "sizeBytes": 4035397,
+      "sha256": "e60aead82badd12d40ebb2f71c688587fb197cf365e14a34d2aee79666957d86",
+      "split": false
+    },
+    {
+      "path": "ears-and-tail/E1_FoxEars_4K_Textures/E1_FoxEar_R_NormalDX.png",
+      "sizeBytes": 10210101,
+      "sha256": "0ec2b54c304e85e9d682b7ac8a0ffea66485a05c81a118e376738af510903cb5",
+      "split": false
+    },
+    {
+      "path": "ears-and-tail/E1_FoxEars_4K_Textures/E1_FoxEar_R_Roughness.png",
+      "sizeBytes": 1864655,
+      "sha256": "e089d78f57f0df84dec637815af19d33735ceb20eb0934b8c0dbb207a19f9be8",
+      "split": false
+    }
+  ]
+}

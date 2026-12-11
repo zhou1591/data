@@ -1,0 +1,271 @@
+{
+  "schema": "shanhai-rig-physics-manifest.v1",
+  "projectId": "proj-e1-white-fox",
+  "characterName": "白色九尾狐 E1",
+  "officialToolchain": {
+    "masterSkeleton": "UE5 Manny / Quinn (SK_Mannequin, 67 core+twist+finger bones + 3 eye/jaw = ~70 base)",
+    "riggingAbBenchmark": "Tripo animate_rig vs Blender Rigify + Game Rig Tools (UE5 Quinn export)",
+    "locomotionLibrary": "UE 5.8 Game Animation Sample (500+ Motion Matching) + IK Rig / IK Retargeter / Control Rig",
+    "facialStandard": "52 ARKit Blendshapes + independent L/R eye bones + jaw bone",
+    "physicsPrimary": "UE5 KawaiiPhysics (A-tier all chains, +1.5cm colliders, floor Z>=8cm)",
+    "physicsClothUpgrade": "UE 5.8 Chaos Cloth Dataflow (B-tier ultra-sheer wide sleeve / cape with MaxDistance + Backstop)",
+    "blenderPreviz": "Blender Wiggle 2 (pre-export damping & collision preview -> <4MB MP4)"
+  },
+  "maxBonesPerSkeletalMesh": 150,
+  "baseRestPoseTargets": {
+    "rootOriginMm": [
+      0,
+      0,
+      0
+    ],
+    "aPoseArmAbductionDeg": [
+      35,
+      45
+    ],
+    "elbowPosteriorPreBendDeg": [
+      5,
+      10
+    ],
+    "kneeAnteriorPreBendDeg": [
+      3,
+      5
+    ],
+    "footToeOutDeg": [
+      0,
+      5
+    ],
+    "fingerCurlDeg": [
+      10,
+      15
+    ],
+    "requiredTwistBones": 8
+  },
+  "secondaryChains": [
+    {
+      "id": "fox_ears",
+      "category": "ears",
+      "label": "一对白狐耳（俏皮微颤）",
+      "enabled": true,
+      "meshScope": "SK_Head_E1_Low",
+      "parentBone": "head",
+      "bonePrefix": "ear_fox_",
+      "chainsCount": 2,
+      "jointsPerChain": 2,
+      "minBoneCount": 4,
+      "physicsEngine": "KawaiiPhysics",
+      "kawaiiPreset": {
+        "damping": 0.2,
+        "stiffness": 0.22,
+        "worldDampingLocation": 0.85,
+        "limitAngleDeg": 20,
+        "convergenceTargetSec": 1.5
+      },
+      "colliders": [
+        "head"
+      ],
+      "plannedSecondaryBones": 4,
+      "designBasis": "两只现有狐耳，左右各自独立变形，真人耳不计入。"
+    },
+    {
+      "id": "long_hair_cards",
+      "category": "hair",
+      "label": "独立 3 层长发发片（SK_Hair）",
+      "enabled": true,
+      "meshScope": "SK_Hair",
+      "parentBone": "head",
+      "bonePrefix": "hair_",
+      "chainsCount": 5,
+      "jointsPerChain": 5,
+      "minBoneCount": 25,
+      "physicsEngine": "KawaiiPhysics",
+      "kawaiiPreset": {
+        "damping": 0.2,
+        "stiffness": 0.08,
+        "worldDampingLocation": 0.8,
+        "limitAngleDeg": 45,
+        "convergenceTargetSec": 2.2
+      },
+      "colliders": [
+        "head",
+        "neck_01",
+        "clavicle_l",
+        "clavicle_r",
+        "spine_03",
+        "planar_chest_front"
+      ],
+      "plannedSecondaryBones": 25,
+      "designBasis": "独立三层发型的动态主链，按五束分区，Step 06 待制作。"
+    },
+    {
+      "id": "high_slit_skirt",
+      "category": "skirt",
+      "label": "前高开衩不对称长裙摆",
+      "enabled": true,
+      "meshScope": "SK_Outfit",
+      "parentBone": "pelvis",
+      "bonePrefix": "skirt_",
+      "chainsCount": 6,
+      "jointsPerChain": 4,
+      "minBoneCount": 24,
+      "physicsEngine": "KawaiiPhysics",
+      "kawaiiPreset": {
+        "damping": 0.22,
+        "stiffness": 0.06,
+        "worldDampingLocation": 0.8,
+        "limitAngleDeg": 55,
+        "floorLimitZCm": 8.0,
+        "convergenceTargetSec": 2.2
+      },
+      "colliders": [
+        "pelvis",
+        "thigh_l",
+        "thigh_r",
+        "calf_l",
+        "calf_r"
+      ],
+      "plannedSecondaryBones": 24,
+      "designBasis": "按前开衩分开左右裙片，前左右各一、侧各一、后左右各一。"
+    },
+    {
+      "id": "left_sheer_sleeve",
+      "category": "sleeves",
+      "label": "严格单侧左肩薄纱广袖（A档 Kawaii / B档 Chaos Cloth）",
+      "enabled": true,
+      "meshScope": "SK_LeftSleeve",
+      "parentBone": "upperarm_l",
+      "bonePrefix": "sleeve_l_",
+      "chainsCount": 3,
+      "jointsPerChain": 5,
+      "minBoneCount": 15,
+      "physicsEngine": "KawaiiPhysics (A-tier) -> Chaos Cloth Dataflow + Backstop (B-tier)",
+      "kawaiiPreset": {
+        "damping": 0.28,
+        "stiffness": 0.03,
+        "worldDampingLocation": 0.75,
+        "limitAngleDeg": 65,
+        "convergenceTargetSec": 2.5
+      },
+      "colliders": [
+        "upperarm_l",
+        "lowerarm_l",
+        "spine_02",
+        "spine_03",
+        "pelvis"
+      ],
+      "plannedSecondaryBones": 15,
+      "designBasis": "按同一左广袖的内、中、外层布片分链，右侧为零。"
+    },
+    {
+      "id": "nine_fox_tails",
+      "category": "tails",
+      "label": "九尾毛绒狐尾（拆独立 SkeletalMesh 挂 pelvis Socket 防超单网 150 骨上限）",
+      "enabled": true,
+      "meshScope": "SK_FoxTails_9x",
+      "parentBone": "pelvis",
+      "bonePrefix": "tail_",
+      "chainsCount": 9,
+      "jointsPerChain": 5,
+      "minBoneCount": 45,
+      "physicsEngine": "KawaiiPhysics",
+      "kawaiiPreset": {
+        "damping": 0.15,
+        "stiffness": 0.05,
+        "worldDampingLocation": 0.8,
+        "limitAngleDeg": 55,
+        "floorLimitZCm": 8.0,
+        "convergenceTargetSec": 2.5
+      },
+      "colliders": [
+        "pelvis",
+        "thigh_l",
+        "thigh_r",
+        "calf_l",
+        "calf_r"
+      ],
+      "plannedSecondaryBones": 45,
+      "designBasis": "根据已批准单尾侧顶图配置 9 个独立起点，五节尾椎各自受控。"
+    },
+    {
+      "id": "rigid_charms_tassels",
+      "category": "accessories",
+      "label": "发簪/耳坠/腰间细挂饰（独立 Socket 刚性或 2 节轻阻尼）",
+      "enabled": false,
+      "meshScope": "StaticMesh Socket / 2-joint physics",
+      "parentBone": "head / pelvis",
+      "bonePrefix": "charm_",
+      "chainsCount": 0,
+      "jointsPerChain": 0,
+      "minBoneCount": 0,
+      "physicsEngine": "Socket + optional KawaiiPhysics",
+      "kawaiiPreset": {
+        "damping": 0.28,
+        "stiffness": 0.15,
+        "worldDampingLocation": 0.85,
+        "limitAngleDeg": 30,
+        "convergenceTargetSec": 1.8
+      },
+      "colliders": [
+        "head",
+        "pelvis",
+        "thigh_l",
+        "thigh_r"
+      ],
+      "plannedSecondaryBones": 0,
+      "designBasis": "Step 03 已剥离发簪、耳坠和腰垂链。后续定稿若恢复刚性饰件，按批准 Socket 另入清单。"
+    }
+  ],
+  "acceptanceCriteria": {
+    "dampingConvergenceMaxSec": 2.5,
+    "zeroJitterAtIdle": true,
+    "zeroFloorClipBelowCm": 8.0,
+    "zeroInterMeshPenetrationInRom6Poses": true,
+    "minTargetFpsDualCamera": 60
+  },
+  "orderId": "ORDER-2026-12-11-05",
+  "deliverableStage": "05",
+  "status": "PLANNED_FOR_STEP08",
+  "meshAndTextureState": "Step 05 模块规划；发片、长裙、广袖和九尾对应后续制作、绑骨及物理实测。",
+  "sourceEvidence": {
+    "locked_head_r04": {
+      "path": "E:/UEProjects/ShanHaiAssets/Tripo/handoff/jobs/2026-12-10-e1-clean-head-natural-h35/attempt-r03/blender/r04-local-repair/e1-clean-head-natural-h35-r04-verified.glb",
+      "sha256": "d197bc9661be04de6630e8bdc95d822a7e06733ad27a3a5b79da003ae6ea4b28"
+    },
+    "approved_costume": {
+      "path": "E:/UEProjects/ShanHaiAssets/Tripo/characters/nine_tailed_fox/e1-semireal-v2-4k/cand-a.png",
+      "sha256": "21db1a8c96ea163c1683b9a6f800a676b47b2edf7666e3c3ddb29ed9e9640220"
+    },
+    "left_sleeve_front": {
+      "path": "E:/UEProjects/ShanHaiAssets/Tripo/characters/nine_tailed_fox/e1-step03-outfit-props-4k/sleeve-front.png",
+      "sha256": "e246d228f79f8d65d76b6ae593939da163f960812c94327564c95116b6481ba3"
+    },
+    "left_sleeve_back": {
+      "path": "E:/UEProjects/ShanHaiAssets/Tripo/characters/nine_tailed_fox/e1-step03-outfit-props-4k/sleeve-back.png",
+      "sha256": "90b4269ba8341a0bd3edbe807fa23425a8caccacae29d6394b8f3a1534b80177"
+    },
+    "single_tail_side": {
+      "path": "E:/UEProjects/ShanHaiAssets/Tripo/characters/nine_tailed_fox/e1-step03-outfit-props-4k/tail-side.png",
+      "sha256": "2e4477b56d6d92552a7802d968f40817379c93c305d0158c1f15bfa13e1cc605"
+    },
+    "single_tail_top": {
+      "path": "E:/UEProjects/ShanHaiAssets/Tripo/characters/nine_tailed_fox/e1-step03-outfit-props-4k/tail-top.png",
+      "sha256": "cbdd6aba732a06f2b534b6b12aabc3d2b30103456e9f0bc075f0adaea63edd7d"
+    }
+  },
+  "neckInterface": "v003 / 48 vertices / Z=1439.5 mm",
+  "baselineBoneCountPlanning": 70,
+  "maxBonesPerMobileSkeletalMesh": 75,
+  "provisionalDesktopBoneBudgets": {
+    "SK_BaseBody_v003_Low": 70,
+    "SK_Head_E1_Low": 74,
+    "SK_Hair": 95,
+    "SK_Outfit": 94,
+    "SK_LeftSleeve": 85,
+    "SK_FoxTails_9x": 115
+  },
+  "mobileBudgetStrategy": "Step 08 按实际独立网格删减无权重骨并核查骨架每网 ≤75 根。移动端骨架数量由实际工程回读确认。",
+  "runtimeEvidenceRequiredAtStep08": [
+    "现有网格/权重/实测骨架",
+    "6 姿态 ROM 与碰撞预计算",
+    "实际阻尼收敛时间、地板与双相机帧率"
+  ]
+}
